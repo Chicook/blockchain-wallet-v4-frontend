@@ -5,7 +5,6 @@
 *.swp
 *~
 .idea/
-.vscode
 
 # Node
 node_modules
@@ -61,3 +60,4 @@ config/ssl/*
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+config.bat
